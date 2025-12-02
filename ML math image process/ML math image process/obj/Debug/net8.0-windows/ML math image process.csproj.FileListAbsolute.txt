@@ -1,0 +1,16 @@
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML_math_image_process.Form1.resources
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.GenerateResource.cache
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfoInputs.cache
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfo.cs
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.CoreCompileInputs.cache
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.exe
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.deps.json
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.runtimeconfig.json
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.dll
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.dll
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\refint\ML math image process.dll
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.genruntimeconfig.cache
+C:\Users\esman\Desktop\ntp\ML math image process\ML math image process\obj\Debug\net8.0-windows\ref\ML math image process.dll
